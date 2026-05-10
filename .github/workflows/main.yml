@@ -6,7 +6,7 @@ on:
       config:
           description: 'kernel config target'
           required: true
-          default: 'vince.config'
+          default: 'mido.config'
       kernelname:
           description: 'Kernel name'
           required: true
